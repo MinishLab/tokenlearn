@@ -1,6 +1,9 @@
 
 <h2 align="center">
-  <img width="25%" alt="Tokenlearn logo" src="assets/images/tokenlearn_logo.webp"><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MinishLab/tokenlearn/main/assets/images/tokenlearn_logo_dark.png">
+    <img width="32%" alt="Tokenlearn logo" src="https://raw.githubusercontent.com/MinishLab/tokenlearn/main/assets/images/tokenlearn_logo_light.png">
+  </picture><br/>
   Pre-train Static Word Embeddings
 </h2>
 
